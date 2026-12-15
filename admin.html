@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Painel de controle — Alianças de Moedas Antigas</title>
+<style>
+:root{--bg:#0B0A08;--bg2:#14110D;--card:#1A1610;--line:#2E2820;--gold:#D4AF37;--gold-l:#F3E5AB;--fg:#F5EFE3;--mut:#B5AB9A;--ok:#7BC47F;--erro:#E88;--grad:linear-gradient(135deg,#F3E5AB 0%,#D4AF37 50%,#B8860B 100%)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5;padding-bottom:110px}
+.wrap{max-width:820px;margin:0 auto;padding:18px 16px 30px}
+h1{font-family:Georgia,serif;font-weight:500;font-size:30px;margin:6px 0 4px}
+h1 em{color:var(--gold)}
+.sub{color:var(--mut);margin:0 0 18px}
+h2{font-family:Georgia,serif;font-weight:500;font-size:23px;margin:0 0 6px}
+h3{margin:18px 0 8px;font-size:16px;color:var(--gold-l)}
+section{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:18px 16px;margin:16px 0}
+.ajuda{color:var(--mut);font-size:14px;margin:6px 0 12px}
+label{display:block;font-size:13px;font-weight:600;letter-spacing:.04em;color:var(--gold-l);margin:14px 0 6px}
+input,textarea,select{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:8px;color:var(--fg);padding:13px 12px;font-size:16px;font-family:inherit}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--gold);outline-offset:1px}
+textarea{min-height:74px;resize:vertical}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 22px;border-radius:999px;border:0;cursor:pointer;background:var(--grad);color:#0B0A08;font-weight:700;font-size:15px;letter-spacing:.04em;text-decoration:none}
+.btn.linha{background:transparent;border:1px solid #6B5524;color:var(--gold-l)}
+.btn.perigo{background:transparent;border:1px solid #7A3434;color:#F0A3A3}
+.btn.pequeno{min-height:44px;padding:0 16px;font-size:14px}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.linha-botoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+#status{border-radius:10px;padding:14px 16px;margin:16px 0;display:none;font-size:15px}
+#status.ok{display:block;background:#16240F;border:1px solid #3E6128;color:#CFE8C4}
+#status.erro{display:block;background:#2A1111;border:1px solid #7A3434;color:#F6CFCF}
+#status.info{display:block;background:var(--card);border:1px solid #6B5524;color:var(--gold-l)}
+.modelo{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin:12px 0}
+.modelo-topo{display:flex;gap:12px;align-items:center}
+.modelo-topo img{width:64px;height:64px;object-fit:cover;border-radius:8px;border:1px solid #6B5524;background:#ECE7DD}
+.sem-foto{width:64px;height:64px;border-radius:8px;border:1px dashed #6B5524;display:flex;align-items:center;justify-content:center;color:var(--mut);font-size:11px;text-align:center;padding:4px;flex:none}
+.modelo-topo b{font-size:17px}
+.modelo-topo span{display:block;color:var(--mut);font-size:13px}
+.grade{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+@media(max-width:560px){.grade{grid-template-columns:1fr}}
+.check{display:flex;align-items:center;gap:10px;margin-top:18px;font-size:15px;color:var(--fg);letter-spacing:0}
+.check input{width:24px;height:24px;accent-color:var(--gold)}
+.barra-salvar{position:fixed;left:0;right:0;bottom:0;background:rgba(11,10,8,.96);border-top:1px solid #6B5524;padding:12px 16px calc(12px + env(safe-area-inset-bottom));z-index:20}
+.barra-salvar .interno{max-width:820px;margin:0 auto;display:flex;align-items:center;gap:12px}
+.barra-salvar .btn{flex:1;min-height:58px;font-size:17px}
+#estado{font-size:13px;color:var(--mut);min-width:86px}
+details{border-top:1px solid var(--line);padding:10px 0}
+summary{cursor:pointer;font-weight:600;color:var(--gold-l);padding:6px 0}
+code{background:#000;border:1px solid var(--line);border-radius:4px;padding:1px 5px;font-size:13px}
+ol{padding-left:22px}
+li{margin:6px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Painel de <em>controle</em></h1>
+  <p class="sub">Alianças de Moedas Antigas — altere textos, preços, modelos e fotos. Ao salvar, o site é republicado sozinho em poucos minutos.</p>
+
+  <div id="status" role="status" aria-live="polite"></div>
+
+  <section id="secao-token">
+    <h2>1. Sua chave de acesso (token)</h2>
+    <p class="ajuda">Para <b>salvar</b> alterações, o painel precisa de uma chave do GitHub criada por você. Ela fica guardada <b>só neste aparelho</b> (no navegador do seu celular) e nunca é enviada para outro lugar além do GitHub. Sem a chave, qualquer pessoa pode abrir esta página, mas <b>ninguém consegue salvar nada</b> — é a chave que protege o site. Não compartilhe a chave com ninguém.</p>
+    <label for="token">Chave do GitHub (token)</label>
+    <input id="token" type="password" autocomplete="off" placeholder="Cole a chave aqui (começa com github_pat_)">
+    <div class="linha-botoes">
+      <button class="btn pequeno" id="salvarToken" type="button">Guardar chave neste aparelho</button>
+      <button class="btn pequeno linha" id="apagarToken" type="button">Apagar chave</button>
+      <button class="btn pequeno linha" id="carregarGithub" type="button">Carregar dados do GitHub</button>
+    </div>
+    <p class="ajuda" id="tokenEstado"></p>
+    <details>
+      <summary>Como criar a chave (uma vez só)</summary>
+      <ol>
+        <li>Entre no GitHub com a sua conta e abra <code>github.com/settings/tokens</code></li>
+        <li>Toque em <b>Generate new token</b> → <b>Fine-grained token</b>.</li>
+        <li>Nome: <code>painel-aliancas</code>. Validade: a maior que aparecer.</li>
+        <li>Em <b>Repository access</b>, escolha <b>Only select repositories</b> e selecione só <b>aliancas-moedas-antigas</b>.</li>
+        <li>Em <b>Permissions → Repository permissions</b>, ache <b>Contents</b> e escolha <b>Read and write</b>. Não mexa em mais nada.</li>
+        <li>Toque em <b>Generate token</b>, copie a chave e cole no campo acima.</li>
+      </ol>
+    </details>
+  </section>
+
+  <section id="secao-geral">
+    <h2>2. Informações gerais</h2>
+    <p class="ajuda">WhatsApp só com números, com código do país e DDD. Ex.: <code>5514996490902</code>.</p>
+    <label for="whatsapp">WhatsApp (só números)</label>
+    <input id="whatsapp" type="tel" inputmode="numeric" autocomplete="off">
+    <div id="textos"></div>
+    <h3>Benefícios (lista da seção “Por que moeda antiga”)</h3>
+    <div id="beneficios"></div>
+    <h3>Passos de “Como pedir”</h3>
+    <div id="passos"></div>
+    <h3>Perguntas frequentes</h3>
+    <div id="faq"></div>
+    <div class="linha-botoes">
+      <button class="btn pequeno linha" id="adicionarFaq" type="button">+ Adicionar pergunta</button>
+    </div>
+  </section>
+
+  <section id="secao-modelos">
+    <h2>3. Modelos e preços</h2>
+    <p class="ajuda">Preço <b>0</b> aparece no site como “Sob consulta”. Largura <b>0</b> aparece como “larguras variadas”. Foto nova: escolha a imagem do celular — ela é enviada na hora para a pasta <code>assets</code> (precisa da chave) e entra no site quando você salvar e publicar.</p>
+    <label for="busca">Buscar por código ou nome</label>
+    <input id="busca" type="search" placeholder="Ex.: MA-82 ou solitário" autocomplete="off">
+    <div class="linha-botoes">
+      <button class="btn pequeno" id="adicionarModelo" type="button">+ Adicionar modelo novo</button>
+    </div>
+    <p class="ajuda" id="contagemModelos"></p>
+    <div id="modelos"></div>
+    <datalist id="categorias">
+      <option value="Clássica"></option><option value="Com pedras"></option>
+      <option value="Chanfrada"></option><option value="Abaulada"></option>
+      <option value="Reta"></option><option value="Gravação lateral"></option>
+      <option value="Solitário"></option>
+    </datalist>
+  </section>
+
+  <section>
+    <h2>4. Salvar</h2>
+    <p class="ajuda">Confira as alterações e toque no botão dourado aqui embaixo. O painel grava no GitHub e o Render republica o site sozinho em poucos minutos. Se der erro, nada é alterado no site — a mensagem explica o que aconteceu.</p>
+  </section>
+</div>
+
+<div class="barra-salvar"><div class="interno">
+  <span id="estado">Carregando…</span>
+  <button class="btn" id="salvar" type="button">Salvar e publicar</button>
+</div></div>
+
+<script>
+(function(){
+'use strict';
+var DONO='Damacena13', REPO='aliancas-moedas-antigas', BRANCH='main';
+var API='https://api.github.com/repos/'+DONO+'/'+REPO+'/contents/';
+var CHAVE_TOKEN='aliancas_admin_token_github';
+var dados=null, shaAtual=null, sujo=false, carregadoDoGithub=false;
+
+/*TESTAVEIS_INICIO*/
+function b64EncodeUtf8(texto){
+  var bytes=new TextEncoder().encode(texto), bin='';
+  for(var i=0;i<bytes.length;i+=0x8000){
+    bin+=String.fromCharCode.apply(null,bytes.subarray(i,i+0x8000));
+  }
+  return btoa(bin);
+}
+function b64DecodeUtf8(b64){
+  var bin=atob(String(b64).replace(/\s/g,''));
+  var bytes=new Uint8Array(bin.length);
+  for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+  return new TextDecoder().decode(bytes);
+}
+function caminhoFoto(codigo){
+  return 'assets/'+String(codigo||'').trim().toUpperCase().replace(/[^A-Z0-9_-]/g,'')+'.jpg';
+}
+function validarDados(d){
+  var erros=[];
+  if(!d||typeof d!=='object')return ['Dados vazios.'];
+  var wa=String(d.whatsapp||'').replace(/\D/g,'');
+  if(wa.length<10||wa.length>15)erros.push('WhatsApp inválido: confira o número (país + DDD + número, só dígitos).');
+  if(!Array.isArray(d.modelos)||!d.modelos.length)erros.push('A lista de modelos está vazia.');
+  var vistos={};
+  (d.modelos||[]).forEach(function(m,i){
+    var cod=String(m.codigo||'').trim();
+    if(!cod)erros.push('Modelo nº '+(i+1)+' está sem código.');
+    else if(vistos[cod.toUpperCase()])erros.push('Código repetido: '+cod+'. Cada modelo precisa de um código único.');
+    vistos[cod.toUpperCase()]=1;
+    if(!(Number(m.preco)>=0))erros.push('Preço inválido no modelo '+(cod||i+1)+': use um número maior ou igual a 0 (0 = sob consulta).');
+    if(!(Number(m.largura)>=0))erros.push('Largura inválida no modelo '+(cod||i+1)+'.');
+  });
+  return erros;
+}
+function montarPayloadPut(d,sha){
+  var corpo={
+    message:'Atualiza informações da landing page pelo painel',
+    content:b64EncodeUtf8(JSON.stringify(d,null,2)+'\n'),
+    branch:BRANCH
+  };
+  if(sha)corpo.sha=sha;
+  return corpo;
+}
+/*TESTAVEIS_FIM*/
+
+var $=function(id){return document.getElementById(id)};
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function mostrarStatus(tipo,msg){
+  var el=$('status');el.className=tipo;el.textContent=msg;
+  el.scrollIntoView({behavior:'smooth',block:'center'});
+}
+function marcarSujo(){
+  sujo=true;$('estado').textContent='Alterações não salvas';
+}
+function marcarLimpo(texto){
+  sujo=false;$('estado').textContent=texto||'Tudo salvo';
+}
+window.addEventListener('beforeunload',function(e){
+  if(sujo){e.preventDefault();e.returnValue='';}
+});
+
+function token(){return (localStorage.getItem(CHAVE_TOKEN)||'').trim()}
+function atualizarTokenEstado(){
+  $('tokenEstado').textContent=token()
+    ?'Chave guardada neste aparelho. Você já pode salvar e publicar.'
+    :'Nenhuma chave guardada: o painel está em modo leitura. Para salvar, cole a chave acima.';
+}
+$('salvarToken').addEventListener('click',function(){
+  var v=$('token').value.trim();
+  if(!v){mostrarStatus('erro','Cole a chave no campo antes de guardar.');return;}
+  localStorage.setItem(CHAVE_TOKEN,v);$('token').value='';
+  atualizarTokenEstado();
+  mostrarStatus('info','Chave guardada neste aparelho. Agora toque em “Carregar dados do GitHub” para conferir se ela funciona.');
+});
+$('apagarToken').addEventListener('click',function(){
+  localStorage.removeItem(CHAVE_TOKEN);$('token').value='';
+  atualizarTokenEstado();
+  mostrarStatus('info','Chave apagada deste aparelho. Sem ela, ninguém salva alterações por este painel.');
+});
+
+function cabecalhos(){
+  var h={'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'};
+  if(token())h['Authorization']='Bearer '+token();
+  return h;
+}
+function erroAmigavel(status){
+  if(status===401)return 'A chave não foi aceita (pode ter vencido ou sido copiada incompleta). Crie uma chave nova e cole de novo.';
+  if(status===403)return 'O GitHub recusou: a chave não tem permissão de escrita neste repositório. Confira se ela é só do repositório aliancas-moedas-antigas com Contents em “Read and write”.';
+  if(status===404)return 'Não encontrei o arquivo ou o repositório com essa chave. Confira se a chave foi criada para o repositório aliancas-moedas-antigas.';
+  if(status===409||status===422)return 'Alguém alterou os dados ao mesmo tempo. Recarreguei a versão mais nova — confira e salve de novo.';
+  return 'O GitHub respondeu com erro '+status+'. Nada foi alterado no site. Tente de novo em alguns minutos.';
+}
+function buscarArquivoGithub(caminho){
+  return fetch(API+caminho+'?ref='+BRANCH,{headers:cabecalhos(),cache:'no-cache'})
+    .then(function(r){
+      if(r.status===404)return null;
+      if(!r.ok)throw new Error(erroAmigavel(r.status));
+      return r.json();
+    });
+}
+
+/* ---------- formulários de textos ---------- */
+var CAMPOS_TEXTO=[
+ ['tituloPagina','Título da aba do navegador','input'],
+ ['descricaoPagina','Descrição para Google/compartilhamento','textarea'],
+ ['barraNome','Barra do topo — nome','input'],
+ ['barraTexto','Barra do topo — texto','input'],
+ ['marcaLinha1','Marca (topo) — linha 1','input'],
+ ['marcaLinha2','Marca (topo) — linha 2','input'],
+ ['botaoWhatsappTopo','Botão WhatsApp do topo','input'],
+ ['selo','Selo acima do título (ex.: 116 modelos…)','input'],
+ ['tituloPrincipal','Título principal','textarea'],
+ ['tituloDestaque','Título principal — parte dourada','input'],
+ ['subtitulo','Subtítulo / chamada','textarea'],
+ ['botaoPrincipal','Botão principal','input'],
+ ['botaoModelos','Botão “ver modelos”','input'],
+ ['check1','Vantagem rápida 1','input'],
+ ['check2','Vantagem rápida 2','input'],
+ ['check3','Vantagem rápida 3','input'],
+ ['fotoTopo1','Foto do topo 1 (caminho, ex.: assets/MA-20.jpg)','input'],
+ ['fotoTopo2','Foto do topo 2 (caminho, ex.: assets/MA-23.jpg)','input'],
+ ['fato1Valor','Faixa de números 1 — valor','input'],['fato1Texto','Faixa de números 1 — texto','input'],
+ ['fato2Valor','Faixa de números 2 — valor','input'],['fato2Texto','Faixa de números 2 — texto','input'],
+ ['fato3Valor','Faixa de números 3 — valor','input'],['fato3Texto','Faixa de números 3 — texto','input'],
+ ['fato4Valor','Faixa de números 4 — valor','input'],['fato4Texto','Faixa de números 4 — texto','input'],
+ ['beneficiosSelo','Seção benefícios — selo','input'],
+ ['beneficiosTitulo','Seção benefícios — título','textarea'],
+ ['beneficiosTexto','Seção benefícios — texto','textarea'],
+ ['comoSelo','Seção como pedir — selo','input'],
+ ['comoTitulo','Seção como pedir — título','textarea'],
+ ['catalogoSelo','Catálogo — selo','input'],
+ ['catalogoTitulo','Catálogo — título','textarea'],
+ ['catalogoTexto','Catálogo — texto','textarea'],
+ ['catalogoChamadaTitulo','Catálogo, caixa de fotos — título','input'],
+ ['catalogoChamadaTexto','Catálogo, caixa de fotos — texto','textarea'],
+ ['catalogoChamadaBotao','Catálogo, caixa de fotos — botão','input'],
+ ['gravacaoSelo','Gravação — selo','input'],
+ ['gravacaoTitulo','Gravação — título','textarea'],
+ ['gravacaoTexto','Gravação — texto','textarea'],
+ ['faqSelo','Dúvidas — selo','input'],
+ ['faqTitulo','Dúvidas — título','input'],
+ ['finalTitulo','Final da página — título','textarea'],
+ ['finalTexto','Final da página — texto','textarea'],
+ ['finalBotao','Final da página — botão','input'],
+ ['rodapeMarca','Rodapé — marca','input'],
+ ['rodapeSubtitulo','Rodapé — subtítulo','input'],
+ ['rodapeTexto','Rodapé — texto pequeno','input']
+];
+function montarTextos(){
+  $('textos').innerHTML=CAMPOS_TEXTO.map(function(c){
+    var v=esc((dados.textos||{})[c[0]]||'');
+    var campo=c[2]==='textarea'
+      ?'<textarea data-texto="'+c[0]+'">'+v+'</textarea>'
+      :'<input data-texto="'+c[0]+'" value="'+v+'">';
+    return '<label>'+esc(c[1])+'</label>'+campo;
+  }).join('');
+}
+function montarListaEditavel(id,itens,rotuloTitulo,rotuloTexto,comExcluir){
+  $(id).innerHTML=(itens||[]).map(function(item,i){
+    return '<div class="modelo"><label>'+rotuloTitulo+' '+(i+1)+'</label>'
+      +'<input data-lista="'+id+'" data-i="'+i+'" data-campo="titulo" value="'+esc(item.titulo||item.pergunta||'')+'">'
+      +'<label>'+rotuloTexto+'</label>'
+      +'<textarea data-lista="'+id+'" data-i="'+i+'" data-campo="texto">'+esc(item.texto||item.resposta||'')+'</textarea>'
+      +(comExcluir?'<div class="linha-botoes"><button class="btn pequeno perigo" type="button" data-excluir-faq="'+i+'">Excluir pergunta</button></div>':'')
+      +'</div>';
+  }).join('');
+}
+function montarGerais(){
+  $('whatsapp').value=dados.whatsapp||'';
+  montarTextos();
+  montarListaEditavel('beneficios',dados.textos.beneficios,'Benefício','Texto',false);
+  montarListaEditavel('passos',dados.textos.passos,'Passo','Texto',false);
+  montarListaEditavel('faq',dados.textos.faq,'Pergunta','Resposta',true);
+}
+
+/* ---------- modelos ---------- */
+function montarModelos(){
+  var q=($('busca').value||'').trim().toUpperCase();
+  var lista=dados.modelos.map(function(m,i){return {m:m,i:i}})
+    .filter(function(x){return !q||String(x.m.codigo).toUpperCase().indexOf(q)>=0||String(x.m.nome).toUpperCase().indexOf(q)>=0});
+  $('contagemModelos').textContent='Mostrando '+lista.length+' de '+dados.modelos.length+' modelos.';
+  $('modelos').innerHTML=lista.map(function(x){
+    var m=x.m,i=x.i;
+    var foto=m.foto
+      ?'<img src="'+esc(m.foto)+'" alt="" loading="lazy" onerror="this.outerHTML=\'<div class=&quot;sem-foto&quot;>sem foto</div>\'">'
+      :'<div class="sem-foto">sem foto</div>';
+    return '<div class="modelo" data-card="'+i+'">'
+      +'<div class="modelo-topo">'+foto+'<div><b>'+esc(m.codigo)+'</b><span>'+esc(m.nome)+'</span>'
+      +'<span>'+(Number(m.preco)>0?'R$ '+Number(m.preco)+' o par':'Sob consulta')+(m.novo?' · Novo':'')+'</span></div></div>'
+      +'<div class="grade">'
+      +'<div><label>Código</label><input data-modelo="'+i+'" data-campo="codigo" value="'+esc(m.codigo)+'"></div>'
+      +'<div><label>Nome</label><input data-modelo="'+i+'" data-campo="nome" value="'+esc(m.nome)+'"></div>'
+      +'<div><label>Preço do par (R$ — 0 = sob consulta)</label><input data-modelo="'+i+'" data-campo="preco" type="number" min="0" step="1" inputmode="numeric" value="'+esc(m.preco)+'"></div>'
+      +'<div><label>Largura (mm — 0 = variadas)</label><input data-modelo="'+i+'" data-campo="largura" type="number" min="0" step="1" inputmode="numeric" value="'+esc(m.largura)+'"></div>'
+      +'<div><label>Categoria</label><input data-modelo="'+i+'" data-campo="categoria" list="categorias" value="'+esc(m.categoria)+'"></div>'
+      +'<div><label>Foto (caminho)</label><input data-modelo="'+i+'" data-campo="foto" value="'+esc(m.foto||'')+'" placeholder="assets/MA-00.jpg"></div>'
+      +'</div>'
+      +'<label class="check"><input type="checkbox" data-modelo="'+i+'" data-campo="novo" '+(m.novo?'checked':'')+'> Mostrar selo “Novo”</label>'
+      +'<label>Trocar / adicionar foto do celular</label>'
+      +'<input type="file" accept="image/*" data-foto-modelo="'+i+'">'
+      +'<div class="linha-botoes"><button class="btn pequeno perigo" type="button" data-excluir-modelo="'+i+'">Excluir modelo</button></div>'
+      +'</div>';
+  }).join('')||'<p class="ajuda">Nenhum modelo com essa busca.</p>';
+}
+function montarTudo(){montarGerais();montarModelos();}
+
+document.addEventListener('input',function(e){
+  var el=e.target;
+  if(!dados)return;
+  if(el.id==='whatsapp'){dados.whatsapp=el.value.replace(/\D/g,'');marcarSujo();return;}
+  if(el.id==='busca'){montarModelos();return;}
+  if(el.dataset&&el.dataset.texto){
+    dados.textos[el.dataset.texto]=el.value;marcarSujo();return;
+  }
+  if(el.dataset&&el.dataset.lista){
+    var lista=dados.textos[el.dataset.lista],item=lista[+el.dataset.i];
+    if(el.dataset.lista==='faq'){
+      if(el.dataset.campo==='titulo')item.pergunta=el.value;else item.resposta=el.value;
+    }else item[el.dataset.campo]=el.value;
+    marcarSujo();return;
+  }
+  if(el.dataset&&el.dataset.modelo!==undefined&&el.dataset.campo){
+    var m=dados.modelos[+el.dataset.modelo],campo=el.dataset.campo;
+    if(campo==='novo')m.novo=el.checked;
+    else if(campo==='preco'||campo==='largura')m[campo]=el.value===''?0:Number(el.value);
+    else m[campo]=el.value;
+    marcarSujo();
+  }
+});
+document.addEventListener('change',function(e){
+  var el=e.target;
+  if(el.dataset&&el.dataset.fotoModelo!==undefined&&el.files&&el.files[0]){
+    enviarFoto(+el.dataset.fotoModelo,el.files[0]);
+    el.value='';
+  }
+});
+document.addEventListener('click',function(e){
+  var ex=e.target.closest('[data-excluir-modelo]');
+  if(ex){
+    var i=+ex.dataset.excluirModelo,m=dados.modelos[i];
+    if(confirm('Excluir o modelo '+m.codigo+' ('+m.nome+') do catálogo?')){
+      dados.modelos.splice(i,1);marcarSujo();montarModelos();
+      mostrarStatus('info','Modelo '+m.codigo+' removido da lista. Toque em “Salvar e publicar” para valer no site.');
+    }
+    return;
+  }
+  var ef=e.target.closest('[data-excluir-faq]');
+  if(ef){
+    if(confirm('Excluir esta pergunta das dúvidas frequentes?')){
+      dados.textos.faq.splice(+ef.dataset.excluirFaq,1);marcarSujo();montarGerais();
+    }
+  }
+});
+$('adicionarModelo').addEventListener('click',function(){
+  var maior=0;
+  dados.modelos.forEach(function(m){
+    var n=parseInt(String(m.codigo).replace(/\D/g,''),10);
+    if(n>maior)maior=n;
+  });
+  var codigo='MA-'+String(maior+1).padStart(2,'0');
+  dados.modelos.unshift({codigo:codigo,largura:8,categoria:'Clássica',nome:'Aliança Moeda 8mm',preco:0,novo:true,foto:''});
+  $('busca').value='';marcarSujo();montarModelos();
+  mostrarStatus('info','Modelo '+codigo+' criado no topo da lista. Ajuste nome, preço e foto e depois salve e publique.');
+  $('secao-modelos').scrollIntoView({behavior:'smooth'});
+});
+$('adicionarFaq').addEventListener('click',function(){
+  dados.textos.faq.push({pergunta:'Nova pergunta?',resposta:'Resposta aqui.'});
+  marcarSujo();montarGerais();
+});
+
+/* ---------- foto ---------- */
+function imagemParaJpegBase64(arquivo){
+  return new Promise(function(resolve,reject){
+    var url=URL.createObjectURL(arquivo),img=new Image();
+    img.onload=function(){
+      try{
+        var max=1200,escala=Math.min(1,max/Math.max(img.naturalWidth,img.naturalHeight));
+        var c=document.createElement('canvas');
+        c.width=Math.max(1,Math.round(img.naturalWidth*escala));
+        c.height=Math.max(1,Math.round(img.naturalHeight*escala));
+        c.getContext('2d').drawImage(img,0,0,c.width,c.height);
+        URL.revokeObjectURL(url);
+        resolve(c.toDataURL('image/jpeg',0.85).split(',')[1]);
+      }catch(err){URL.revokeObjectURL(url);reject(err);}
+    };
+    img.onerror=function(){URL.revokeObjectURL(url);reject(new Error('formato'));};
+    img.src=url;
+  });
+}
+function enviarFoto(indice,arquivo){
+  var m=dados.modelos[indice];
+  if(!token()){
+    mostrarStatus('erro','Para enviar foto, primeiro guarde a chave do GitHub na seção 1. Sem a chave, nada é enviado.');
+    return;
+  }
+  var caminho=caminhoFoto(m.codigo);
+  if(caminho==='assets/.jpg'){
+    mostrarStatus('erro','Preencha o código do modelo antes de enviar a foto.');
+    return;
+  }
+  mostrarStatus('info','Enviando a foto do modelo '+m.codigo+'…');
+  imagemParaJpegBase64(arquivo).then(function(b64){
+    return buscarArquivoGithub(caminho).then(function(existente){
+      var corpo={message:'Atualiza foto do modelo '+m.codigo+' pelo painel',content:b64,branch:BRANCH};
+      if(existente&&existente.sha)corpo.sha=existente.sha;
+      return fetch(API+caminho,{method:'PUT',headers:Object.assign({'Content-Type':'application/json'},cabecalhos()),body:JSON.stringify(corpo)});
+    });
+  }).then(function(r){
+    if(!r.ok)throw new Error(erroAmigavel(r.status));
+    m.foto=caminho;marcarSujo();montarModelos();
+    mostrarStatus('ok','Foto do modelo '+m.codigo+' enviada para '+caminho+'. Agora toque em “Salvar e publicar” para ela entrar no site.');
+  }).catch(function(err){
+    mostrarStatus('erro',err&&err.message==='formato'
+      ?'Não consegui ler essa imagem neste aparelho. Tente uma foto JPG ou PNG da galeria.'
+      :(err&&err.message)||'Falha ao enviar a foto. Nada foi alterado.');
+  });
+}
+
+/* ---------- carregar e salvar ---------- */
+function aplicarCarregado(novosDados,sha,origem){
+  dados=novosDados;
+  if(!dados.textos)dados.textos={};
+  ['beneficios','passos','faq'].forEach(function(k){if(!Array.isArray(dados.textos[k]))dados.textos[k]=[]});
+  shaAtual=sha||null;
+  montarTudo();marcarLimpo(origem);
+}
+function carregarDoGithub(){
+  if(!token()){
+    mostrarStatus('erro','Guarde a chave do GitHub primeiro (seção 1) para carregar direto do repositório.');
+    return Promise.resolve(false);
+  }
+  mostrarStatus('info','Carregando os dados atuais do GitHub…');
+  return buscarArquivoGithub('dados.json').then(function(arq){
+    if(!arq)throw new Error('O arquivo dados.json ainda não existe no repositório. Publique primeiro o painel (dados.json, index.html e admin.html na raiz) e tente de novo.');
+    aplicarCarregado(JSON.parse(b64DecodeUtf8(arq.content)),arq.sha,'Dados do GitHub');
+    carregadoDoGithub=true;
+    mostrarStatus('ok','Dados carregados do GitHub. Pode editar e salvar.');
+    return true;
+  }).catch(function(err){
+    mostrarStatus('erro',(err&&err.message)||'Não consegui carregar do GitHub.');
+    return false;
+  });
+}
+$('carregarGithub').addEventListener('click',carregarDoGithub);
+
+function carregarPublico(){
+  return fetch('dados.json',{cache:'no-cache'})
+    .then(function(r){if(!r.ok)throw new Error('sem dados.json');return r.json()})
+    .then(function(d){
+      aplicarCarregado(d,null,'Modo leitura');
+      mostrarStatus('info',token()
+        ?'Dados carregados do site. Para salvar com segurança, o painel confere a versão do GitHub antes de gravar.'
+        :'Você está em modo leitura (sem chave). Pode olhar tudo; para salvar alterações, guarde a chave do GitHub na seção 1.');
+    })
+    .catch(function(){
+      if(token())return carregarDoGithub();
+      mostrarStatus('erro','Não encontrei o dados.json do site. Se o painel acabou de ser publicado, aguarde alguns minutos e recarregue a página.');
+      $('estado').textContent='Sem dados';
+    });
+}
+
+$('salvar').addEventListener('click',function(){
+  if(!dados){mostrarStatus('erro','Os dados ainda não carregaram. Aguarde e tente de novo.');return;}
+  if(!token()){
+    mostrarStatus('erro','Para salvar e publicar, guarde a chave do GitHub na seção 1. Sem a chave, suas alterações ficam só nesta tela.');
+    $('secao-token').scrollIntoView({behavior:'smooth'});
+    return;
+  }
+  var erros=validarDados(dados);
+  if(erros.length){mostrarStatus('erro','Confira antes de salvar: '+erros.join(' '));return;}
+  var botao=$('salvar');botao.disabled=true;botao.textContent='Salvando…';
+  mostrarStatus('info','Conferindo a versão atual no GitHub e salvando…');
+  buscarArquivoGithub('dados.json').then(function(atual){
+    if(atual&&shaAtual&&atual.sha!==shaAtual){
+      /* conflito: alguem salvou depois que carregamos; recarrega a versao nova */
+      aplicarCarregado(JSON.parse(b64DecodeUtf8(atual.content)),atual.sha,'Recarregado');
+      carregadoDoGithub=true;
+      throw new Error('CONFLITO');
+    }
+    var sha=atual?atual.sha:null;
+    return fetch(API+'dados.json',{
+      method:'PUT',
+      headers:Object.assign({'Content-Type':'application/json'},cabecalhos()),
+      body:JSON.stringify(montarPayloadPut(dados,sha))
+    });
+  }).then(function(r){
+    if(r.status===409||r.status===422){
+      return carregarDoGithub().then(function(){throw new Error('CONFLITO');});
+    }
+    if(!r.ok)throw new Error(erroAmigavel(r.status));
+    return r.json();
+  }).then(function(resp){
+    if(resp&&resp.content&&resp.content.sha)shaAtual=resp.content.sha;
+    carregadoDoGithub=true;marcarLimpo('Publicando…');
+    mostrarStatus('ok','Salvo e publicado! O Render republica o site sozinho — em poucos minutos as alterações aparecem em aliancas-moedas-antigas.onrender.com. Se não aparecer, feche e abra a página do site de novo.');
+  }).catch(function(err){
+    if(err&&err.message==='CONFLITO'){
+      mostrarStatus('erro','Os dados foram alterados em outro lugar enquanto você editava. Recarreguei a versão mais nova nesta tela — confira, refaça sua alteração e salve de novo. Nada foi sobrescrito.');
+    }else{
+      mostrarStatus('erro',(err&&err.message)||'Não consegui salvar. Nada foi alterado no site.');
+    }
+  }).then(function(){
+    botao.disabled=false;botao.textContent='Salvar e publicar';
+  });
+});
+
+atualizarTokenEstado();
+carregarPublico();
+})();
+</script>
+</body>
+</html>
