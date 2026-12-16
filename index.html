@@ -313,7 +313,7 @@ function render(){
   chips();
 }
 function chips(){
-  var W=[0,3,4,5,6,7,8,10],K=['Todas','Clássica','Com pedras','Chanfrada','Abaulada','Reta','Gravação lateral','Solitário'];
+  var W=[0,4,5,6,7,8,10],K=['Todas','Clássica','Com pedras','Chanfrada','Abaulada','Reta','Gravação lateral','Solitário'];
   function mk(id,list,get,set,lab){var el=document.getElementById(id);el.innerHTML=list.map(function(x,i){return '<button type="button" class="chip" data-i="'+i+'" aria-pressed="'+(get()===x)+'">'+lab(x)+'</button>'}).join('');
     el.onclick=function(e){var b=e.target.closest('button');if(!b)return;set(list[+b.dataset.i]);st.n=12;render()}}
   mk('wchips',W,function(){return st.w},function(x){st.w=x},function(x){return x?x+' mm':'Todas'});
