@@ -27,7 +27,7 @@ textarea{min-height:74px;resize:vertical}
 .btn.pequeno{min-height:44px;padding:0 16px;font-size:14px}
 .btn:disabled{opacity:.45;cursor:not-allowed}
 .linha-botoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
-#status{border-radius:10px;padding:14px 16px;margin:16px 0;display:none;font-size:15px}
+#status{position:fixed;left:16px;right:16px;bottom:calc(100px + env(safe-area-inset-bottom));max-width:788px;margin:0 auto;z-index:30;border-radius:10px;padding:14px 16px;display:none;font-size:15px;box-shadow:0 16px 40px -12px rgba(0,0,0,.85);cursor:pointer}
 #status.ok{display:block;background:#16240F;border:1px solid #3E6128;color:#CFE8C4}
 #status.erro{display:block;background:#2A1111;border:1px solid #7A3434;color:#F6CFCF}
 #status.info{display:block;background:var(--card);border:1px solid #6B5524;color:var(--gold-l)}
@@ -184,10 +184,14 @@ function montarPayloadPut(d,sha){
 
 var $=function(id){return document.getElementById(id)};
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+var statusTimer=null;
 function mostrarStatus(tipo,msg){
+  /* aviso flutuante sobre a barra de salvar: a tela NUNCA rola ao salvar */
   var el=$('status');el.className=tipo;el.textContent=msg;
-  el.scrollIntoView({behavior:'smooth',block:'center'});
+  if(statusTimer)clearTimeout(statusTimer);
+  statusTimer=setTimeout(function(){el.className='';el.textContent='';},tipo==='erro'?12000:7000);
 }
+$('status').addEventListener('click',function(){this.className='';this.textContent='';});
 function marcarSujo(){
   sujo=true;$('estado').textContent='Alterações não salvas';
 }
@@ -338,7 +342,7 @@ function montarModelos(){
       +'</div>';
   }).join('')||'<p class="ajuda">Nenhum modelo com essa busca.</p>';
 }
-function montarTudo(){montarGerais();montarModelos();}
+function montarTudo(){var y=window.scrollY;montarGerais();montarModelos();window.scrollTo(0,y);}
 
 document.addEventListener('input',function(e){
   var el=e.target;
