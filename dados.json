@@ -115,7 +115,7 @@
       "largura": 8,
       "categoria": "Com pedras",
       "nome": "Aliança Moeda 8mm 15 pedras",
-      "preco": 320,
+      "preco": 680,
       "novo": false,
       "foto": "assets/MA-01.jpg"
     },
@@ -126,7 +126,7 @@
       "nome": "Aliança Moeda 10mm gravação lateral",
       "preco": 450,
       "novo": false,
-      "foto": "assets/MA-02.svg"
+      "foto": "assets/MA-02.jpg"
     },
     {
       "codigo": "MA-03",
