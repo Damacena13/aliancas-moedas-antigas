@@ -103,8 +103,11 @@ li{margin:6px 0}
   <section id="secao-modelos">
     <h2>3. Modelos e preços</h2>
     <p class="ajuda">Preço <b>0</b> aparece no site como “Sob consulta”. Largura <b>0</b> aparece como “larguras variadas”. Foto nova: escolha a imagem do celular — ela é enviada na hora para a pasta <code>assets</code> (precisa da chave) e entra no site quando você salvar e publicar.</p>
-    <label for="busca">Buscar por código ou nome</label>
-    <input id="busca" type="search" placeholder="Ex.: MA-82 ou solitário" autocomplete="off">
+    <label for="busca">🔎 Buscar modelo pelo código ou pelo nome</label>
+    <input id="busca" type="search" placeholder="Ex.: MA-05, ma05, 5 ou solitário" autocomplete="off">
+    <div class="linha-botoes">
+      <button class="btn pequeno" id="limparBusca" type="button">Limpar busca</button>
+    </div>
     <div class="linha-botoes">
       <button class="btn pequeno" id="adicionarModelo" type="button">+ Adicionar modelo novo</button>
     </div>
@@ -337,11 +340,24 @@ function montarGerais(){
 }
 
 /* ---------- modelos ---------- */
+function normalizarBusca(t){
+  return String(t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase().replace(/[^A-Z0-9]/g,'');
+}
 function montarModelos(){
-  var q=($('busca').value||'').trim().toUpperCase();
+  var qBruta=($('busca').value||'').trim();
+  var q=normalizarBusca(qBruta);
+  var qNome=qBruta.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase();
   var lista=dados.modelos.map(function(m,i){return {m:m,i:i}})
-    .filter(function(x){return !q||String(x.m.codigo).toUpperCase().indexOf(q)>=0||String(x.m.nome).toUpperCase().indexOf(q)>=0});
-  $('contagemModelos').textContent='Mostrando '+lista.length+' de '+dados.modelos.length+' modelos.';
+    .filter(function(x){
+      if(!q)return true;
+      var cod=normalizarBusca(x.m.codigo);
+      var numero=String(parseInt(cod.replace(/\D/g,''),10)||'');
+      var nome=String(x.m.nome).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase();
+      return cod.indexOf(q)>=0||numero===q||nome.indexOf(qNome)>=0;
+    });
+  $('contagemModelos').textContent=qBruta
+    ?'Busca "'+qBruta+'": '+lista.length+' modelo(s) encontrado(s) de '+dados.modelos.length+'.'
+    :'Mostrando '+lista.length+' de '+dados.modelos.length+' modelos.';
   $('modelos').innerHTML=lista.map(function(x){
     var m=x.m,i=x.i;
     var foto=m.foto
@@ -396,6 +412,9 @@ document.addEventListener('change',function(e){
     enviarFoto(+el.dataset.fotoModelo,el.files[0]);
     el.value='';
   }
+});
+$('limparBusca').addEventListener('click',function(){
+  $('busca').value='';montarModelos();$('busca').focus();
 });
 document.addEventListener('click',function(e){
   var ex=e.target.closest('[data-excluir-modelo]');
