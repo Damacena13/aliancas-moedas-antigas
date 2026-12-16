@@ -256,6 +256,15 @@
     },
     {
       "codigo": "MA-17",
+      "largura": 8,
+      "categoria": "Com pedras",
+      "nome": "Aliança Moeda Frisos + Solitário",
+      "preco": 397,
+      "novo": true,
+      "foto": "assets/frisos-solitario.svg"
+    },
+    {
+      "codigo": "MA-18",
       "largura": 10,
       "categoria": "Com pedras",
       "nome": "Aliança Moeda 10mm 30 pedras",
@@ -264,7 +273,7 @@
       "foto": "assets/MA-05.jpg"
     },
     {
-      "codigo": "MA-18",
+      "codigo": "MA-19",
       "largura": 10,
       "categoria": "Com pedras",
       "nome": "Aliança Moeda 10mm 40 pedras",
@@ -273,7 +282,7 @@
       "foto": "assets/MA-04.jpg"
     },
     {
-      "codigo": "MA-19",
+      "codigo": "MA-20",
       "largura": 10,
       "categoria": "Clássica",
       "nome": "Aliança Moeda 10mm",
@@ -282,7 +291,7 @@
       "foto": "assets/MA-08.svg"
     },
     {
-      "codigo": "MA-20",
+      "codigo": "MA-21",
       "largura": 8,
       "categoria": "Com pedras",
       "nome": "Aliança Moeda 8mm 15 pedras",
@@ -291,22 +300,13 @@
       "foto": "assets/MA-01.jpg"
     },
     {
-      "codigo": "MA-21",
+      "codigo": "MA-22",
       "largura": 10,
       "categoria": "Gravação lateral",
       "nome": "Aliança Moeda 10mm gravação lateral",
       "preco": 799,
       "novo": false,
       "foto": "assets/MA-02.jpg"
-    },
-    {
-      "codigo": "MA-22",
-      "largura": 8,
-      "categoria": "Com pedras",
-      "nome": "Aliança Moeda Frisos + Solitário",
-      "preco": 0,
-      "novo": true,
-      "foto": "assets/frisos-solitario.svg"
     },
     {
       "codigo": "MA-23",
