@@ -152,7 +152,17 @@ function b64DecodeUtf8(b64){
   return new TextDecoder().decode(bytes);
 }
 function caminhoFoto(codigo){
-  return 'assets/'+String(codigo||'').trim().toUpperCase().replace(/[^A-Z0-9_-]/g,'')+'.jpg';
+  /* nome unico com horario: nunca sobrescreve a foto de outro modelo,
+     mesmo depois que os codigos sao renumerados */
+  var base=String(codigo||'').trim().toUpperCase().replace(/[^A-Z0-9_-]/g,'');
+  return 'assets/'+base+'-'+Date.now().toString(36)+'.jpg';
+}
+function renumerarModelos(modelos){
+  /* sequencia sempre normal: MA-01, MA-02, MA-03... sem buracos */
+  (modelos||[]).forEach(function(m,i){
+    m.codigo='MA-'+String(i+1).padStart(2,'0');
+  });
+  return modelos;
 }
 function validarDados(d){
   var erros=[];
@@ -378,9 +388,12 @@ document.addEventListener('click',function(e){
   var ex=e.target.closest('[data-excluir-modelo]');
   if(ex){
     var i=+ex.dataset.excluirModelo,m=dados.modelos[i];
-    if(confirm('Excluir o modelo '+m.codigo+' ('+m.nome+') do catálogo?')){
-      dados.modelos.splice(i,1);marcarSujo();montarModelos();
-      mostrarStatus('info','Modelo '+m.codigo+' removido da lista. Toque em “Salvar e publicar” para valer no site.');
+    if(confirm('Excluir o modelo '+m.codigo+' ('+m.nome+') do catálogo? Os códigos seguintes serão renumerados para a sequência ficar normal, sem buracos.')){
+      var codigoExcluido=m.codigo;
+      dados.modelos.splice(i,1);
+      renumerarModelos(dados.modelos);
+      marcarSujo();montarModelos();
+      mostrarStatus('info','Modelo '+codigoExcluido+' removido e sequência reorganizada: agora são '+dados.modelos.length+' modelos, de MA-01 a '+dados.modelos[dados.modelos.length-1].codigo+', sem buracos. Toque em “Salvar e publicar” para valer no site.');
     }
     return;
   }
@@ -434,7 +447,7 @@ function enviarFoto(indice,arquivo){
     return;
   }
   var caminho=caminhoFoto(m.codigo);
-  if(caminho==='assets/.jpg'){
+  if(!String(m.codigo||'').trim()){
     mostrarStatus('erro','Preencha o código do modelo antes de enviar a foto.');
     return;
   }
