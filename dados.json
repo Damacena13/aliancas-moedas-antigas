@@ -120,6 +120,15 @@
       "foto": "assets/MA-01.jpg"
     },
     {
+      "codigo": "MA-02",
+      "largura": 10,
+      "categoria": "Gravação lateral",
+      "nome": "Aliança Moeda 10mm gravação lateral",
+      "preco": 450,
+      "novo": false,
+      "foto": "assets/MA-02.jpg"
+    },
+    {
       "codigo": "MA-03",
       "largura": 10,
       "categoria": "Com pedras",
