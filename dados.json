@@ -265,6 +265,15 @@
     },
     {
       "codigo": "MA-18",
+      "largura": 4,
+      "categoria": "Com pedras",
+      "nome": "Aliança Moeda Fina 1 Pedra",
+      "preco": 399,
+      "novo": true,
+      "foto": "assets/fina-uma-pedra.svg"
+    },
+    {
+      "codigo": "MA-19",
       "largura": 10,
       "categoria": "Com pedras",
       "nome": "Aliança Moeda 10mm 30 pedras",
@@ -273,7 +282,7 @@
       "foto": "assets/MA-05.jpg"
     },
     {
-      "codigo": "MA-19",
+      "codigo": "MA-20",
       "largura": 10,
       "categoria": "Com pedras",
       "nome": "Aliança Moeda 10mm 40 pedras",
@@ -282,7 +291,7 @@
       "foto": "assets/MA-04.jpg"
     },
     {
-      "codigo": "MA-20",
+      "codigo": "MA-21",
       "largura": 10,
       "categoria": "Clássica",
       "nome": "Aliança Moeda 10mm",
@@ -291,7 +300,7 @@
       "foto": "assets/MA-08.svg"
     },
     {
-      "codigo": "MA-21",
+      "codigo": "MA-22",
       "largura": 8,
       "categoria": "Com pedras",
       "nome": "Aliança Moeda 8mm 15 pedras",
@@ -300,7 +309,7 @@
       "foto": "assets/MA-01.jpg"
     },
     {
-      "codigo": "MA-22",
+      "codigo": "MA-23",
       "largura": 10,
       "categoria": "Gravação lateral",
       "nome": "Aliança Moeda 10mm gravação lateral",
@@ -309,7 +318,7 @@
       "foto": "assets/MA-02.jpg"
     },
     {
-      "codigo": "MA-23",
+      "codigo": "MA-24",
       "largura": 8,
       "categoria": "Com pedras",
       "nome": "Aliança Moeda Modelo Realeza",
@@ -318,7 +327,7 @@
       "foto": "assets/modelo-realeza.svg"
     },
     {
-      "codigo": "MA-24",
+      "codigo": "MA-25",
       "largura": 8,
       "categoria": "Com pedras",
       "nome": "Aliança Moeda Reta + Aparador e Solitário",
@@ -327,7 +336,7 @@
       "foto": "assets/reta-aparador-solitario.svg"
     },
     {
-      "codigo": "MA-25",
+      "codigo": "MA-26",
       "largura": 8,
       "categoria": "Com pedras",
       "nome": "Aliança Moeda Escovada Cravejada + Solitário",
@@ -336,7 +345,7 @@
       "foto": "assets/escovada-cravejada-solitario.svg"
     },
     {
-      "codigo": "MA-26",
+      "codigo": "MA-27",
       "largura": 10,
       "categoria": "Gravação lateral",
       "nome": "Aliança Moeda Gravação Lateral + Pedras",
@@ -345,7 +354,7 @@
       "foto": "assets/gravacao-lateral-pedras.svg"
     },
     {
-      "codigo": "MA-27",
+      "codigo": "MA-28",
       "largura": 8,
       "categoria": "Com pedras",
       "nome": "Aliança Moeda Reta 2 Frisos e 1 Pedra",
@@ -354,7 +363,7 @@
       "foto": "assets/reta-dois-frisos-uma-pedra.svg"
     },
     {
-      "codigo": "MA-28",
+      "codigo": "MA-29",
       "largura": 10,
       "categoria": "Gravação lateral",
       "nome": "Aliança Moeda Gravação Lateral Canal Pedras",
@@ -363,7 +372,7 @@
       "foto": "assets/gravacao-lateral-canal-pedras.svg"
     },
     {
-      "codigo": "MA-29",
+      "codigo": "MA-30",
       "largura": 8,
       "categoria": "Com pedras",
       "nome": "Aliança Moeda 2 Frisos e 1 Pedra (Caixa Coração)",
@@ -372,7 +381,7 @@
       "foto": "assets/dois-frisos-uma-pedra.svg"
     },
     {
-      "codigo": "MA-30",
+      "codigo": "MA-31",
       "largura": 8,
       "categoria": "Com pedras",
       "nome": "Aliança Moeda Escovada Frisos + Cravejada",
@@ -381,7 +390,7 @@
       "foto": "assets/escovada-frisos-cravejada.svg"
     },
     {
-      "codigo": "MA-31",
+      "codigo": "MA-32",
       "largura": 6,
       "categoria": "Reta",
       "nome": "Aliança Moeda Reta Lisa Clássica",
@@ -390,7 +399,7 @@
       "foto": "assets/reta-lisa.svg"
     },
     {
-      "codigo": "MA-32",
+      "codigo": "MA-33",
       "largura": 0,
       "categoria": "Solitário",
       "nome": "Anel Solitário Moeda Antiga",
@@ -399,7 +408,7 @@
       "foto": "assets/anel-solitario.svg"
     },
     {
-      "codigo": "MA-33",
+      "codigo": "MA-34",
       "largura": 6,
       "categoria": "Abaulada",
       "nome": "Aliança Moeda Abaulada Clássica",
@@ -408,7 +417,7 @@
       "foto": "assets/abaulada-classica.svg"
     },
     {
-      "codigo": "MA-34",
+      "codigo": "MA-35",
       "largura": 6,
       "categoria": "Com pedras",
       "nome": "Aliança Moeda Reta + Cravejada e Solitário",
@@ -417,7 +426,7 @@
       "foto": "assets/reta-cravejada-solitario.svg"
     },
     {
-      "codigo": "MA-35",
+      "codigo": "MA-36",
       "largura": 0,
       "categoria": "Solitário",
       "nome": "Anel Solitário Clássico Moeda Antiga",
@@ -426,7 +435,7 @@
       "foto": "assets/anel-solitario-classico.svg"
     },
     {
-      "codigo": "MA-36",
+      "codigo": "MA-37",
       "largura": 6,
       "categoria": "Com pedras",
       "nome": "Aliança Moeda 2 Frisos + Aparador Cravejado",
@@ -435,7 +444,7 @@
       "foto": "assets/frisos-aparador-cravejado.svg"
     },
     {
-      "codigo": "MA-37",
+      "codigo": "MA-38",
       "largura": 8,
       "categoria": "Com pedras",
       "nome": "Aliança Moeda Escovada Frisos + Aparador",
@@ -444,25 +453,7 @@
       "foto": "assets/escovada-frisos-aparador.svg"
     },
     {
-      "codigo": "MA-38",
-      "largura": 4,
-      "categoria": "Com pedras",
-      "nome": "Aliança Moeda Fina 1 Pedra",
-      "preco": 0,
-      "novo": true,
-      "foto": "assets/fina-uma-pedra.svg"
-    },
-    {
       "codigo": "MA-39",
-      "largura": 6,
-      "categoria": "Clássica",
-      "nome": "Aliança Moeda 6mm",
-      "preco": 120,
-      "novo": false,
-      "foto": ""
-    },
-    {
-      "codigo": "MA-40",
       "largura": 6,
       "categoria": "Clássica",
       "nome": "Aliança Moeda 6mm",
@@ -471,7 +462,7 @@
       "foto": ""
     },
     {
-      "codigo": "MA-41",
+      "codigo": "MA-40",
       "largura": 8,
       "categoria": "Clássica",
       "nome": "Aliança Moeda 8mm",
@@ -480,7 +471,7 @@
       "foto": ""
     },
     {
-      "codigo": "MA-42",
+      "codigo": "MA-41",
       "largura": 4,
       "categoria": "Clássica",
       "nome": "Aliança Moeda 4mm",
@@ -489,11 +480,20 @@
       "foto": ""
     },
     {
-      "codigo": "MA-43",
+      "codigo": "MA-42",
       "largura": 4,
       "categoria": "Clássica",
       "nome": "Aliança Moeda 4mm",
       "preco": 180,
+      "novo": false,
+      "foto": ""
+    },
+    {
+      "codigo": "MA-43",
+      "largura": 6,
+      "categoria": "Clássica",
+      "nome": "Aliança Moeda 6mm",
+      "preco": 0,
       "novo": false,
       "foto": ""
     }
