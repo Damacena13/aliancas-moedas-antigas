@@ -612,7 +612,7 @@
       "nome": "Aliança Moeda Reta + Aparador e Solitário",
       "preco": 0,
       "novo": true,
-      "foto": ""
+      "foto": "assets/reta-aparador-solitario.svg"
     },
     {
       "codigo": "MA-57",
@@ -639,7 +639,7 @@
       "nome": "Aliança Moeda Reta 2 Frisos e 1 Pedra",
       "preco": 0,
       "novo": true,
-      "foto": ""
+      "foto": "assets/reta-dois-frisos-uma-pedra.svg"
     },
     {
       "codigo": "MA-60",
@@ -648,7 +648,7 @@
       "nome": "Aliança Moeda Gravação Lateral Canal Pedras",
       "preco": 0,
       "novo": true,
-      "foto": ""
+      "foto": "assets/gravacao-lateral-canal-pedras.svg"
     },
     {
       "codigo": "MA-61",
@@ -657,7 +657,7 @@
       "nome": "Aliança Moeda Abaulada + Fileira Pedras",
       "preco": 0,
       "novo": true,
-      "foto": ""
+      "foto": "assets/abaulada-fileira-pedras.svg"
     },
     {
       "codigo": "MA-62",
@@ -810,7 +810,7 @@
       "nome": "Aliança Moeda Frisos + Fileira Central",
       "preco": 0,
       "novo": true,
-      "foto": ""
+      "foto": "assets/frisos-fileira-central.svg"
     },
     {
       "codigo": "MA-79",
@@ -837,7 +837,7 @@
       "nome": "Aliança Moeda Escovada Frisos + Aparador",
       "preco": 0,
       "novo": true,
-      "foto": ""
+      "foto": "assets/escovada-frisos-aparador.svg"
     },
     {
       "codigo": "MA-82",
