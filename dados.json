@@ -2,14 +2,14 @@
   "whatsapp": "5514996490902",
   "textos": {
     "tituloPagina": "Alianças de Moedas Antigas | Ricardo Damacena",
-    "descricaoPagina": "116 modelos de alianças de moeda antiga com cor de ouro 18k. Não descascam, não enferrujam e saem com gravação interna a laser grátis. A partir de R$ 120 o par. Envio para todo o Brasil.",
+    "descricaoPagina": "86 modelos de alianças de moeda antiga com cor de ouro 18k. Não descascam, não enferrujam e saem com gravação interna a laser grátis. A partir de R$ 120 o par. Envio para todo o Brasil.",
     "barraNome": "Ricardo Damacena",
     "barraTexto": "Gravação interna a laser grátis · Envio seguro para todo o Brasil",
     "marcaLinha1": "ALIANÇAS",
     "marcaLinha2": "DE MOEDAS ANTIGAS",
     "logo": "assets/logomarca.svg",
     "botaoWhatsappTopo": "WhatsApp",
-    "selo": "116 modelos · de 3 a 10 mm",
+    "selo": "86 modelos · de 3 a 10 mm",
     "tituloPrincipal": "Alianças de moeda antiga com a cor do",
     "tituloDestaque": "ouro 18k",
     "subtitulo": "Não descascam, não enferrujam e saem com os nomes e a data gravados a laser por dentro, sem custo. A partir de R$ 120 o par.",
@@ -20,7 +20,7 @@
     "check3": "Envio seguro para todo o Brasil",
     "fotoTopo1": "assets/MA-20.jpg",
     "fotoTopo2": "assets/MA-23.jpg",
-    "fato1Valor": "116",
+    "fato1Valor": "86",
     "fato1Texto": "modelos no catálogo",
     "fato2Valor": "3 a 10 mm",
     "fato2Texto": "de largura",
@@ -58,7 +58,7 @@
     "passos": [
       {
         "titulo": "Escolha o modelo",
-        "texto": "Veja a coleção de 116 modelos e anote o código do que você gostou, como MA-10 ou MA-01."
+        "texto": "Veja a coleção de 86 modelos e anote o código do que você gostou, como MA-10 ou MA-01."
       },
       {
         "titulo": "Envie os dados",
@@ -70,7 +70,7 @@
       }
     ],
     "catalogoSelo": "Modelos e preços",
-    "catalogoTitulo": "Os 116 modelos do catálogo",
+    "catalogoTitulo": "Os 86 modelos do catálogo",
     "catalogoTexto": "Valores por par. Os modelos sem foto aparecem com um desenho da largura da aliança; peça a foto e a cotação pelo WhatsApp.",
     "catalogoChamadaTitulo": "Quer ver a foto de outro modelo?",
     "catalogoChamadaTexto": "Diga o código pelo WhatsApp e receba a foto e o valor. Os 36 modelos novos têm preço sob consulta.",
@@ -255,15 +255,6 @@
       "foto": "assets/MA-16.jpg"
     },
     {
-      "codigo": "MA-17",
-      "largura": 6,
-      "categoria": "Com pedras",
-      "nome": "Aliança Moeda 6mm 15 pedras",
-      "preco": 180,
-      "novo": false,
-      "foto": "assets/MA-17.jpg"
-    },
-    {
       "codigo": "MA-18",
       "largura": 6,
       "categoria": "Com pedras",
@@ -282,15 +273,6 @@
       "foto": "assets/MA-19.jpg"
     },
     {
-      "codigo": "MA-20",
-      "largura": 7,
-      "categoria": "Com pedras",
-      "nome": "Aliança Moeda 7mm 15 pedras",
-      "preco": 180,
-      "novo": false,
-      "foto": "assets/MA-20.jpg"
-    },
-    {
       "codigo": "MA-21",
       "largura": 10,
       "categoria": "Com pedras",
@@ -298,15 +280,6 @@
       "preco": 260,
       "novo": false,
       "foto": "assets/MA-21.jpg"
-    },
-    {
-      "codigo": "MA-22",
-      "largura": 10,
-      "categoria": "Com pedras",
-      "nome": "Aliança Moeda 10mm 30 pedras",
-      "preco": 260,
-      "novo": false,
-      "foto": "assets/MA-22.jpg"
     },
     {
       "codigo": "MA-23",
@@ -372,15 +345,6 @@
       "foto": "assets/MA-29.jpg"
     },
     {
-      "codigo": "MA-30",
-      "largura": 8,
-      "categoria": "Clássica",
-      "nome": "Aliança Moeda 8mm",
-      "preco": 120,
-      "novo": false,
-      "foto": "assets/MA-30.jpg"
-    },
-    {
       "codigo": "MA-31",
       "largura": 8,
       "categoria": "Clássica",
@@ -388,15 +352,6 @@
       "preco": 180,
       "novo": false,
       "foto": "assets/MA-31.jpg"
-    },
-    {
-      "codigo": "MA-32",
-      "largura": 0,
-      "categoria": "Clássica",
-      "nome": "Aliança Moeda 3,5,6,8 e 10",
-      "preco": 120,
-      "novo": false,
-      "foto": "assets/MA-32.jpg"
     },
     {
       "codigo": "MA-33",
@@ -413,15 +368,6 @@
       "categoria": "Clássica",
       "nome": "Aliança Moeda 8mm",
       "preco": 156,
-      "novo": false,
-      "foto": ""
-    },
-    {
-      "codigo": "MA-35",
-      "largura": 8,
-      "categoria": "Clássica",
-      "nome": "Aliança Moeda 8mm",
-      "preco": 180,
       "novo": false,
       "foto": ""
     },
@@ -480,56 +426,11 @@
       "foto": ""
     },
     {
-      "codigo": "MA-43",
-      "largura": 8,
-      "categoria": "Clássica",
-      "nome": "Aliança Moeda 8mm",
-      "preco": 120,
-      "novo": false,
-      "foto": ""
-    },
-    {
-      "codigo": "MA-44",
-      "largura": 6,
-      "categoria": "Clássica",
-      "nome": "Aliança Moeda 6mm",
-      "preco": 124,
-      "novo": false,
-      "foto": ""
-    },
-    {
-      "codigo": "MA-45",
-      "largura": 4,
-      "categoria": "Clássica",
-      "nome": "Aliança Moeda 4mm",
-      "preco": 160,
-      "novo": false,
-      "foto": ""
-    },
-    {
-      "codigo": "MA-46",
-      "largura": 8,
-      "categoria": "Clássica",
-      "nome": "Aliança Moeda 8mm",
-      "preco": 180,
-      "novo": false,
-      "foto": ""
-    },
-    {
       "codigo": "MA-47",
       "largura": 8,
       "categoria": "Clássica",
       "nome": "Aliança Moeda 8mm",
       "preco": 210,
-      "novo": false,
-      "foto": ""
-    },
-    {
-      "codigo": "MA-48",
-      "largura": 8,
-      "categoria": "Clássica",
-      "nome": "Aliança Moeda 8mm",
-      "preco": 180,
       "novo": false,
       "foto": ""
     },
@@ -570,38 +471,11 @@
       "foto": ""
     },
     {
-      "codigo": "MA-53",
-      "largura": 6,
-      "categoria": "Clássica",
-      "nome": "Aliança Moeda 6mm",
-      "preco": 120,
-      "novo": false,
-      "foto": ""
-    },
-    {
-      "codigo": "MA-54",
-      "largura": 8,
-      "categoria": "Clássica",
-      "nome": "Aliança Moeda 8mm",
-      "preco": 120,
-      "novo": false,
-      "foto": ""
-    },
-    {
       "codigo": "MA-55",
       "largura": 10,
       "categoria": "Clássica",
       "nome": "Aliança Moeda 10mm",
       "preco": 220,
-      "novo": false,
-      "foto": ""
-    },
-    {
-      "codigo": "MA-56",
-      "largura": 8,
-      "categoria": "Clássica",
-      "nome": "Aliança Moeda 8mm",
-      "preco": 120,
       "novo": false,
       "foto": ""
     },
@@ -615,83 +489,11 @@
       "foto": ""
     },
     {
-      "codigo": "MA-58",
-      "largura": 8,
-      "categoria": "Clássica",
-      "nome": "Aliança Moeda 8mm",
-      "preco": 180,
-      "novo": false,
-      "foto": ""
-    },
-    {
-      "codigo": "MA-59",
-      "largura": 8,
-      "categoria": "Clássica",
-      "nome": "Aliança Moeda 8mm",
-      "preco": 120,
-      "novo": false,
-      "foto": ""
-    },
-    {
-      "codigo": "MA-60",
-      "largura": 6,
-      "categoria": "Clássica",
-      "nome": "Aliança Moeda 6mm",
-      "preco": 124,
-      "novo": false,
-      "foto": ""
-    },
-    {
       "codigo": "MA-61",
       "largura": 8,
       "categoria": "Clássica",
       "nome": "Aliança Moeda 8mm",
       "preco": 124,
-      "novo": false,
-      "foto": ""
-    },
-    {
-      "codigo": "MA-62",
-      "largura": 8,
-      "categoria": "Clássica",
-      "nome": "Aliança Moeda 8mm",
-      "preco": 120,
-      "novo": false,
-      "foto": ""
-    },
-    {
-      "codigo": "MA-63",
-      "largura": 8,
-      "categoria": "Clássica",
-      "nome": "Aliança Moeda 8mm",
-      "preco": 120,
-      "novo": false,
-      "foto": ""
-    },
-    {
-      "codigo": "MA-64",
-      "largura": 8,
-      "categoria": "Clássica",
-      "nome": "Aliança Moeda 8mm",
-      "preco": 120,
-      "novo": false,
-      "foto": ""
-    },
-    {
-      "codigo": "MA-65",
-      "largura": 8,
-      "categoria": "Clássica",
-      "nome": "Aliança Moeda 8mm",
-      "preco": 180,
-      "novo": false,
-      "foto": ""
-    },
-    {
-      "codigo": "MA-66",
-      "largura": 8,
-      "categoria": "Clássica",
-      "nome": "Aliança Moeda 8mm",
-      "preco": 180,
       "novo": false,
       "foto": ""
     },
@@ -705,64 +507,10 @@
       "foto": ""
     },
     {
-      "codigo": "MA-68",
-      "largura": 10,
-      "categoria": "Clássica",
-      "nome": "Aliança Moeda 10mm",
-      "preco": 124,
-      "novo": false,
-      "foto": ""
-    },
-    {
-      "codigo": "MA-69",
-      "largura": 4,
-      "categoria": "Clássica",
-      "nome": "Aliança Moeda 4mm",
-      "preco": 180,
-      "novo": false,
-      "foto": ""
-    },
-    {
       "codigo": "MA-70",
       "largura": 4,
       "categoria": "Clássica",
       "nome": "Aliança Moeda 4mm",
-      "preco": 120,
-      "novo": false,
-      "foto": ""
-    },
-    {
-      "codigo": "MA-71",
-      "largura": 6,
-      "categoria": "Clássica",
-      "nome": "Aliança Moeda 6mm",
-      "preco": 120,
-      "novo": false,
-      "foto": ""
-    },
-    {
-      "codigo": "MA-72",
-      "largura": 8,
-      "categoria": "Clássica",
-      "nome": "Aliança Moeda 8mm",
-      "preco": 180,
-      "novo": false,
-      "foto": ""
-    },
-    {
-      "codigo": "MA-73",
-      "largura": 6,
-      "categoria": "Clássica",
-      "nome": "Aliança Moeda 6mm",
-      "preco": 120,
-      "novo": false,
-      "foto": ""
-    },
-    {
-      "codigo": "MA-74",
-      "largura": 8,
-      "categoria": "Clássica",
-      "nome": "Aliança Moeda 8mm",
       "preco": 120,
       "novo": false,
       "foto": ""
@@ -773,15 +521,6 @@
       "categoria": "Clássica",
       "nome": "Aliança Moeda 8mm",
       "preco": 188,
-      "novo": false,
-      "foto": ""
-    },
-    {
-      "codigo": "MA-76",
-      "largura": 10,
-      "categoria": "Clássica",
-      "nome": "Aliança Moeda 10mm",
-      "preco": 150,
       "novo": false,
       "foto": ""
     },
@@ -818,15 +557,6 @@
       "categoria": "Clássica",
       "nome": "Aliança Moeda 8mm",
       "preco": 160,
-      "novo": false,
-      "foto": ""
-    },
-    {
-      "codigo": "MA-81",
-      "largura": 6,
-      "categoria": "Clássica",
-      "nome": "Aliança Moeda 6mm",
-      "preco": 180,
       "novo": false,
       "foto": ""
     },
