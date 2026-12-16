@@ -567,7 +567,7 @@
       "nome": "Aliança Moeda Frisos + Solitário",
       "preco": 0,
       "novo": true,
-      "foto": ""
+      "foto": "assets/frisos-solitario.svg"
     },
     {
       "codigo": "MA-52",
@@ -576,7 +576,7 @@
       "nome": "Aliança Moeda Modelo Realeza",
       "preco": 0,
       "novo": true,
-      "foto": ""
+      "foto": "assets/modelo-realeza.svg"
     },
     {
       "codigo": "MA-53",
@@ -621,7 +621,7 @@
       "nome": "Aliança Moeda Escovada Cravejada + Solitário",
       "preco": 0,
       "novo": true,
-      "foto": ""
+      "foto": "assets/escovada-cravejada-solitario.svg"
     },
     {
       "codigo": "MA-58",
@@ -630,7 +630,7 @@
       "nome": "Aliança Moeda Gravação Lateral + Pedras",
       "preco": 0,
       "novo": true,
-      "foto": ""
+      "foto": "assets/gravacao-lateral-pedras.svg"
     },
     {
       "codigo": "MA-59",
@@ -666,7 +666,7 @@
       "nome": "Aliança Moeda 2 Frisos e 1 Pedra (Caixa Coração)",
       "preco": 0,
       "novo": true,
-      "foto": ""
+      "foto": "assets/dois-frisos-uma-pedra.svg"
     },
     {
       "codigo": "MA-63",
@@ -684,7 +684,7 @@
       "nome": "Aliança Moeda Escovada Frisos + Cravejada",
       "preco": 0,
       "novo": true,
-      "foto": ""
+      "foto": "assets/escovada-frisos-cravejada.svg"
     },
     {
       "codigo": "MA-65",
@@ -693,7 +693,7 @@
       "nome": "Aliança Moeda Reta Lisa Clássica",
       "preco": 0,
       "novo": true,
-      "foto": ""
+      "foto": "assets/reta-lisa.svg"
     },
     {
       "codigo": "MA-66",
@@ -711,7 +711,7 @@
       "nome": "Aliança Moeda Abaulada Clássica",
       "preco": 0,
       "novo": true,
-      "foto": ""
+      "foto": "assets/abaulada-classica.svg"
     },
     {
       "codigo": "MA-68",
@@ -729,7 +729,7 @@
       "nome": "Aliança Moeda Reta + Cravejada e Solitário",
       "preco": 0,
       "novo": true,
-      "foto": ""
+      "foto": "assets/reta-cravejada-solitario.svg"
     },
     {
       "codigo": "MA-70",
