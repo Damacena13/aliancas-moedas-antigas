@@ -702,7 +702,7 @@
       "nome": "Anel Solitário Moeda Antiga",
       "preco": 0,
       "novo": true,
-      "foto": ""
+      "foto": "assets/anel-solitario.svg"
     },
     {
       "codigo": "MA-67",
@@ -747,7 +747,7 @@
       "nome": "Anel Solitário Clássico Moeda Antiga",
       "preco": 0,
       "novo": true,
-      "foto": ""
+      "foto": "assets/anel-solitario-classico.svg"
     },
     {
       "codigo": "MA-72",
@@ -819,7 +819,7 @@
       "nome": "Aliança Moeda 2 Frisos + Aparador Cravejado",
       "preco": 0,
       "novo": true,
-      "foto": ""
+      "foto": "assets/frisos-aparador-cravejado.svg"
     },
     {
       "codigo": "MA-80",
