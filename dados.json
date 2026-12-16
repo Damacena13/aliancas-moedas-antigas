@@ -2,14 +2,14 @@
   "whatsapp": "5514996490902",
   "textos": {
     "tituloPagina": "Alianças de Moedas Antigas | Ricardo Damacena",
-    "descricaoPagina": "42 modelos de alianças de moeda antiga com cor de ouro 18k. Não descascam, não enferrujam e saem com gravação interna a laser grátis. A partir de R$ 120 o par. Envio para todo o Brasil.",
+    "descricaoPagina": "43 modelos de alianças de moeda antiga com cor de ouro 18k. Não descascam, não enferrujam e saem com gravação interna a laser grátis. A partir de R$ 120 o par. Envio para todo o Brasil.",
     "barraNome": "Ricardo Damacena",
     "barraTexto": "Gravação interna a laser grátis · Envio seguro para todo o Brasil",
     "marcaLinha1": "ALIANÇAS",
     "marcaLinha2": "DE MOEDAS ANTIGAS",
     "logo": "assets/logomarca.svg",
     "botaoWhatsappTopo": "WhatsApp",
-    "selo": "42 modelos · de 3 a 10 mm",
+    "selo": "43 modelos · de 3 a 10 mm",
     "tituloPrincipal": "Alianças de moeda antiga com a cor do",
     "tituloDestaque": "ouro 18k",
     "subtitulo": "Não descascam, não enferrujam e saem com os nomes e a data gravados a laser por dentro, sem custo. A partir de R$ 120 o par.",
@@ -58,7 +58,7 @@
     "passos": [
       {
         "titulo": "Escolha o modelo",
-        "texto": "Veja a coleção de 42 modelos e anote o código do que você gostou, como MA-10 ou MA-01."
+        "texto": "Veja a coleção de 43 modelos e anote o código do que você gostou, como MA-10 ou MA-01."
       },
       {
         "titulo": "Envie os dados",
@@ -70,7 +70,7 @@
       }
     ],
     "catalogoSelo": "Modelos e preços",
-    "catalogoTitulo": "Os 42 modelos do catálogo",
+    "catalogoTitulo": "Os 43 modelos do catálogo",
     "catalogoTexto": "Valores por par. Os modelos sem foto aparecem com um desenho da largura da aliança; peça a foto e a cotação pelo WhatsApp.",
     "catalogoChamadaTitulo": "Quer ver a foto de outro modelo?",
     "catalogoChamadaTexto": "Diga o código pelo WhatsApp e receba a foto e o valor. Os 36 modelos novos têm preço sob consulta.",
@@ -445,6 +445,15 @@
     },
     {
       "codigo": "MA-38",
+      "largura": 4,
+      "categoria": "Com pedras",
+      "nome": "Aliança Moeda Fina 1 Pedra",
+      "preco": 0,
+      "novo": true,
+      "foto": "assets/fina-uma-pedra.svg"
+    },
+    {
+      "codigo": "MA-39",
       "largura": 6,
       "categoria": "Clássica",
       "nome": "Aliança Moeda 6mm",
@@ -453,7 +462,7 @@
       "foto": ""
     },
     {
-      "codigo": "MA-39",
+      "codigo": "MA-40",
       "largura": 6,
       "categoria": "Clássica",
       "nome": "Aliança Moeda 6mm",
@@ -462,7 +471,7 @@
       "foto": ""
     },
     {
-      "codigo": "MA-40",
+      "codigo": "MA-41",
       "largura": 8,
       "categoria": "Clássica",
       "nome": "Aliança Moeda 8mm",
@@ -471,7 +480,7 @@
       "foto": ""
     },
     {
-      "codigo": "MA-41",
+      "codigo": "MA-42",
       "largura": 4,
       "categoria": "Clássica",
       "nome": "Aliança Moeda 4mm",
@@ -480,7 +489,7 @@
       "foto": ""
     },
     {
-      "codigo": "MA-42",
+      "codigo": "MA-43",
       "largura": 4,
       "categoria": "Clássica",
       "nome": "Aliança Moeda 4mm",
