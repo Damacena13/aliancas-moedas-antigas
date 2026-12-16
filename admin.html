@@ -157,6 +157,19 @@ function caminhoFoto(codigo){
   var base=String(codigo||'').trim().toUpperCase().replace(/[^A-Z0-9_-]/g,'');
   return 'assets/'+base+'-'+Date.now().toString(36)+'.jpg';
 }
+function ordenarModelos(modelos){
+  /* sequencia sempre correta: com foto primeiro, menor preco para o maior,
+     preco 0 (sob consulta) depois dos precos, sem foto no final do catalogo */
+  return (modelos||[]).slice().sort(function(a,b){
+    var fa=a.foto?0:1,fb=b.foto?0:1;
+    if(fa!==fb)return fa-fb;
+    var pa=Number(a.preco)||0,pb=Number(b.preco)||0;
+    if(pa===0&&pb===0)return 0;
+    if(pa===0)return 1;
+    if(pb===0)return -1;
+    return pa-pb;
+  });
+}
 function renumerarModelos(modelos){
   /* sequencia sempre normal: MA-01, MA-02, MA-03... sem buracos */
   (modelos||[]).forEach(function(m,i){
@@ -519,6 +532,9 @@ $('salvar').addEventListener('click',function(){
     $('secao-token').scrollIntoView({behavior:'smooth'});
     return;
   }
+  dados.modelos=ordenarModelos(dados.modelos);
+  renumerarModelos(dados.modelos);
+  montarModelos();
   var erros=validarDados(dados);
   if(erros.length){mostrarStatus('erro','Confira antes de salvar: '+erros.join(' '));return;}
   var botao=$('salvar');botao.disabled=true;botao.textContent='Salvando…';

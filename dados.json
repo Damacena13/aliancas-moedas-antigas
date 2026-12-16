@@ -112,60 +112,6 @@
   "modelos": [
     {
       "codigo": "MA-01",
-      "largura": 8,
-      "categoria": "Com pedras",
-      "nome": "Aliança Moeda 8mm 15 pedras",
-      "preco": 680,
-      "novo": false,
-      "foto": "assets/MA-01.jpg"
-    },
-    {
-      "codigo": "MA-02",
-      "largura": 10,
-      "categoria": "Gravação lateral",
-      "nome": "Aliança Moeda 10mm gravação lateral",
-      "preco": 680,
-      "novo": false,
-      "foto": "assets/MA-02.jpg"
-    },
-    {
-      "codigo": "MA-03",
-      "largura": 10,
-      "categoria": "Com pedras",
-      "nome": "Aliança Moeda 10mm 30 pedras",
-      "preco": 320,
-      "novo": false,
-      "foto": "assets/MA-03.jpg"
-    },
-    {
-      "codigo": "MA-04",
-      "largura": 10,
-      "categoria": "Com pedras",
-      "nome": "Aliança Moeda 10mm 40 pedras",
-      "preco": 510,
-      "novo": false,
-      "foto": "assets/MA-04.jpg"
-    },
-    {
-      "codigo": "MA-05",
-      "largura": 10,
-      "categoria": "Com pedras",
-      "nome": "Aliança Moeda 10mm 30 pedras",
-      "preco": 450,
-      "novo": false,
-      "foto": "assets/MA-05.jpg"
-    },
-    {
-      "codigo": "MA-06",
-      "largura": 10,
-      "categoria": "Clássica",
-      "nome": "Aliança Moeda 10mm",
-      "preco": 140,
-      "novo": false,
-      "foto": "assets/MA-06.jpg"
-    },
-    {
-      "codigo": "MA-07",
       "largura": 10,
       "categoria": "Clássica",
       "nome": "Aliança Moeda 10mm",
@@ -174,16 +120,7 @@
       "foto": "assets/MA-08.svg"
     },
     {
-      "codigo": "MA-08",
-      "largura": 10,
-      "categoria": "Clássica",
-      "nome": "Aliança Moeda 10mm",
-      "preco": 240,
-      "novo": false,
-      "foto": "assets/MA-09.jpg"
-    },
-    {
-      "codigo": "MA-09",
+      "codigo": "MA-02",
       "largura": 8,
       "categoria": "Clássica",
       "nome": "Aliança Moeda 8mm",
@@ -192,7 +129,7 @@
       "foto": "assets/MA-10.jpg"
     },
     {
-      "codigo": "MA-10",
+      "codigo": "MA-03",
       "largura": 0,
       "categoria": "Clássica",
       "nome": "Aliança Moeda 3,5,6,8 e 10",
@@ -201,88 +138,7 @@
       "foto": "assets/MA-11.jpg"
     },
     {
-      "codigo": "MA-11",
-      "largura": 10,
-      "categoria": "Clássica",
-      "nome": "Aliança Moeda 10mm",
-      "preco": 124,
-      "novo": false,
-      "foto": "assets/MA-12.jpg"
-    },
-    {
-      "codigo": "MA-12",
-      "largura": 10,
-      "categoria": "Clássica",
-      "nome": "Aliança Moeda 10mm",
-      "preco": 250,
-      "novo": false,
-      "foto": "assets/MA-13.jpg"
-    },
-    {
-      "codigo": "MA-13",
-      "largura": 10,
-      "categoria": "Clássica",
-      "nome": "Aliança Moeda 10mm",
-      "preco": 200,
-      "novo": false,
-      "foto": "assets/MA-14.jpg"
-    },
-    {
-      "codigo": "MA-14",
-      "largura": 6,
-      "categoria": "Com pedras",
-      "nome": "Aliança Moeda 6mm 15 pedras",
-      "preco": 180,
-      "novo": false,
-      "foto": "assets/MA-15.jpg"
-    },
-    {
-      "codigo": "MA-15",
-      "largura": 8,
-      "categoria": "Com pedras",
-      "nome": "COM PEDRAS Aliança Moeda 8mm 15 pedras",
-      "preco": 180,
-      "novo": false,
-      "foto": "assets/MA-16.jpg"
-    },
-    {
-      "codigo": "MA-16",
-      "largura": 6,
-      "categoria": "Com pedras",
-      "nome": "Aliança Moeda 6mm 1 pedra",
-      "preco": 124,
-      "novo": false,
-      "foto": "assets/MA-18.jpg"
-    },
-    {
-      "codigo": "MA-17",
-      "largura": 7,
-      "categoria": "Com pedras",
-      "nome": "Aliança Moeda 7mm 15 pedras",
-      "preco": 180,
-      "novo": false,
-      "foto": "assets/MA-19.jpg"
-    },
-    {
-      "codigo": "MA-18",
-      "largura": 10,
-      "categoria": "Com pedras",
-      "nome": "Aliança Moeda 10mm 30 pedras",
-      "preco": 260,
-      "novo": false,
-      "foto": "assets/MA-21.jpg"
-    },
-    {
-      "codigo": "MA-19",
-      "largura": 10,
-      "categoria": "Chanfrada",
-      "nome": "Aliança Moeda 10mm chanfrada",
-      "preco": 140,
-      "novo": false,
-      "foto": "assets/MA-27.jpg"
-    },
-    {
-      "codigo": "MA-20",
+      "codigo": "MA-04",
       "largura": 4,
       "categoria": "Chanfrada",
       "nome": "Aliança Moeda 4mm chanfrada",
@@ -291,7 +147,79 @@
       "foto": "assets/MA-28.jpg"
     },
     {
-      "codigo": "MA-21",
+      "codigo": "MA-05",
+      "largura": 10,
+      "categoria": "Clássica",
+      "nome": "Aliança Moeda 10mm",
+      "preco": 124,
+      "novo": false,
+      "foto": "assets/MA-12.jpg"
+    },
+    {
+      "codigo": "MA-06",
+      "largura": 6,
+      "categoria": "Com pedras",
+      "nome": "Aliança Moeda 6mm 1 pedra",
+      "preco": 124,
+      "novo": false,
+      "foto": "assets/MA-18.jpg"
+    },
+    {
+      "codigo": "MA-07",
+      "largura": 6,
+      "categoria": "Clássica",
+      "nome": "Aliança Moeda 6mm",
+      "preco": 132,
+      "novo": false,
+      "foto": "assets/MA-33.jpg"
+    },
+    {
+      "codigo": "MA-08",
+      "largura": 10,
+      "categoria": "Clássica",
+      "nome": "Aliança Moeda 10mm",
+      "preco": 140,
+      "novo": false,
+      "foto": "assets/MA-06.jpg"
+    },
+    {
+      "codigo": "MA-09",
+      "largura": 10,
+      "categoria": "Chanfrada",
+      "nome": "Aliança Moeda 10mm chanfrada",
+      "preco": 140,
+      "novo": false,
+      "foto": "assets/MA-27.jpg"
+    },
+    {
+      "codigo": "MA-10",
+      "largura": 6,
+      "categoria": "Com pedras",
+      "nome": "Aliança Moeda 6mm 15 pedras",
+      "preco": 180,
+      "novo": false,
+      "foto": "assets/MA-15.jpg"
+    },
+    {
+      "codigo": "MA-11",
+      "largura": 8,
+      "categoria": "Com pedras",
+      "nome": "COM PEDRAS Aliança Moeda 8mm 15 pedras",
+      "preco": 180,
+      "novo": false,
+      "foto": "assets/MA-16.jpg"
+    },
+    {
+      "codigo": "MA-12",
+      "largura": 7,
+      "categoria": "Com pedras",
+      "nome": "Aliança Moeda 7mm 15 pedras",
+      "preco": 180,
+      "novo": false,
+      "foto": "assets/MA-19.jpg"
+    },
+    {
+      "codigo": "MA-13",
       "largura": 8,
       "categoria": "Clássica",
       "nome": "Aliança Moeda 8mm",
@@ -300,13 +228,85 @@
       "foto": "assets/MA-31.jpg"
     },
     {
-      "codigo": "MA-22",
-      "largura": 6,
+      "codigo": "MA-14",
+      "largura": 10,
       "categoria": "Clássica",
-      "nome": "Aliança Moeda 6mm",
-      "preco": 132,
+      "nome": "Aliança Moeda 10mm",
+      "preco": 200,
       "novo": false,
-      "foto": "assets/MA-33.jpg"
+      "foto": "assets/MA-14.jpg"
+    },
+    {
+      "codigo": "MA-15",
+      "largura": 10,
+      "categoria": "Clássica",
+      "nome": "Aliança Moeda 10mm",
+      "preco": 240,
+      "novo": false,
+      "foto": "assets/MA-09.jpg"
+    },
+    {
+      "codigo": "MA-16",
+      "largura": 10,
+      "categoria": "Clássica",
+      "nome": "Aliança Moeda 10mm",
+      "preco": 250,
+      "novo": false,
+      "foto": "assets/MA-13.jpg"
+    },
+    {
+      "codigo": "MA-17",
+      "largura": 10,
+      "categoria": "Com pedras",
+      "nome": "Aliança Moeda 10mm 30 pedras",
+      "preco": 260,
+      "novo": false,
+      "foto": "assets/MA-21.jpg"
+    },
+    {
+      "codigo": "MA-18",
+      "largura": 10,
+      "categoria": "Com pedras",
+      "nome": "Aliança Moeda 10mm 30 pedras",
+      "preco": 320,
+      "novo": false,
+      "foto": "assets/MA-03.jpg"
+    },
+    {
+      "codigo": "MA-19",
+      "largura": 10,
+      "categoria": "Com pedras",
+      "nome": "Aliança Moeda 10mm 30 pedras",
+      "preco": 450,
+      "novo": false,
+      "foto": "assets/MA-05.jpg"
+    },
+    {
+      "codigo": "MA-20",
+      "largura": 10,
+      "categoria": "Com pedras",
+      "nome": "Aliança Moeda 10mm 40 pedras",
+      "preco": 510,
+      "novo": false,
+      "foto": "assets/MA-04.jpg"
+    },
+    {
+      "codigo": "MA-21",
+      "largura": 8,
+      "categoria": "Com pedras",
+      "nome": "Aliança Moeda 8mm 15 pedras",
+      "preco": 680,
+      "novo": false,
+      "foto": "assets/MA-01.jpg"
+    },
+    {
+      "codigo": "MA-22",
+      "largura": 10,
+      "categoria": "Gravação lateral",
+      "nome": "Aliança Moeda 10mm gravação lateral",
+      "preco": 680,
+      "novo": false,
+      "foto": "assets/MA-02.jpg"
     },
     {
       "codigo": "MA-23",
@@ -454,15 +454,6 @@
     },
     {
       "codigo": "MA-39",
-      "largura": 4,
-      "categoria": "Clássica",
-      "nome": "Aliança Moeda 4mm",
-      "preco": 160,
-      "novo": false,
-      "foto": ""
-    },
-    {
-      "codigo": "MA-40",
       "largura": 6,
       "categoria": "Clássica",
       "nome": "Aliança Moeda 6mm",
@@ -471,16 +462,16 @@
       "foto": ""
     },
     {
-      "codigo": "MA-41",
-      "largura": 4,
+      "codigo": "MA-40",
+      "largura": 6,
       "categoria": "Clássica",
-      "nome": "Aliança Moeda 4mm",
-      "preco": 180,
+      "nome": "Aliança Moeda 6mm",
+      "preco": 124,
       "novo": false,
       "foto": ""
     },
     {
-      "codigo": "MA-42",
+      "codigo": "MA-41",
       "largura": 8,
       "categoria": "Clássica",
       "nome": "Aliança Moeda 8mm",
@@ -489,11 +480,20 @@
       "foto": ""
     },
     {
-      "codigo": "MA-43",
-      "largura": 6,
+      "codigo": "MA-42",
+      "largura": 4,
       "categoria": "Clássica",
-      "nome": "Aliança Moeda 6mm",
-      "preco": 124,
+      "nome": "Aliança Moeda 4mm",
+      "preco": 160,
+      "novo": false,
+      "foto": ""
+    },
+    {
+      "codigo": "MA-43",
+      "largura": 4,
+      "categoria": "Clássica",
+      "nome": "Aliança Moeda 4mm",
+      "preco": 180,
       "novo": false,
       "foto": ""
     }
