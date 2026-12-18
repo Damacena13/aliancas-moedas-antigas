@@ -88,6 +88,8 @@ li{margin:6px 0}
     <p class="ajuda">WhatsApp só com números, com código do país e DDD. Ex.: <code>5514996490902</code>.</p>
     <label for="whatsapp">WhatsApp (só números)</label>
     <input id="whatsapp" type="tel" inputmode="numeric" autocomplete="off">
+    <label for="facebook">Página do Facebook (link)</label>
+    <input id="facebook" type="url" inputmode="url" autocomplete="off" placeholder="https://www.facebook.com/...">
     <div id="textos"></div>
     <h3>Benefícios (lista da seção “Por que moeda antiga”)</h3>
     <div id="beneficios"></div>
@@ -333,6 +335,7 @@ function montarListaEditavel(id,itens,rotuloTitulo,rotuloTexto,comExcluir){
 }
 function montarGerais(){
   $('whatsapp').value=dados.whatsapp||'';
+  $('facebook').value=dados.facebook||'';
   montarTextos();
   montarListaEditavel('beneficios',dados.textos.beneficios,'Benefício','Texto',false);
   montarListaEditavel('passos',dados.textos.passos,'Passo','Texto',false);
@@ -387,6 +390,7 @@ document.addEventListener('input',function(e){
   var el=e.target;
   if(!dados)return;
   if(el.id==='whatsapp'){dados.whatsapp=el.value.replace(/\D/g,'');marcarSujo();return;}
+  if(el.id==='facebook'){dados.facebook=el.value.trim();marcarSujo();return;}
   if(el.id==='busca'){montarModelos();return;}
   if(el.dataset&&el.dataset.texto){
     dados.textos[el.dataset.texto]=el.value;marcarSujo();return;
